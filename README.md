@@ -20,11 +20,11 @@ This project was generated with the [Angular CLI](https://github.com/angular/ang
 
 ## Getting started
 
-To get the template up and runnning locally, all you need to do is open the repository with VS Code, install all the recommended extensions and run `npm install` to install all required dependencies.
+To get the template up and running locally, all you need to do is open the repository with VS Code, install all the recommended extensions and run `npm install` to install all required dependencies.
 
 ## Git hooks
 
-The project includes client-side pre-commit git hooks using [husky](https://github.com/typicode/husky) and [lint-staged](https://github.com/okonet/lint-staged). After installing all project dependencies, Prettier and Linter are automatically executed before each commit.
+The project includes client-side pre-commit git hooks using [husky](https://github.com/typicode/husky) and [lint-staged](https://github.com/lint-staged/lint-staged). After installing all project dependencies, Prettier and Linter are automatically executed before each commit.
 
 ## Development server
 
