@@ -10,7 +10,7 @@
 ![RxJS](https://img.shields.io/badge/rxjs-%23B7178C.svg?logo=reactivex&logoColor=white)
 ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?logo=visual-studio-code&logoColor=white)
 ![ESLint](https://img.shields.io/badge/ESLint-4B3263?logo=eslint&logoColor=white)
-![Jasmine](https://img.shields.io/badge/jasmine-%238A4182.svg?logo=jasmine&logoColor=white)
+![Vitest](https://img.shields.io/badge/vitest-%236E9F18.svg?logo=vitest&logoColor=white)
 
 ## About the project
 
@@ -48,7 +48,7 @@ Run `npm run lint` to check for _ESLint_ issues and `npm run lint:fix` to automa
 
 ## Running unit tests
 
-Run `npm run test` or `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io) in watch mode. By running `npm run test:coverage` you can execute all unit tests with code coverage.
+Run `npm run test` or `ng test` to execute the unit tests via [Vitest](https://vitest.dev) in watch mode. By running `npm run test:coverage` you can execute all unit tests with code coverage.
 
 ## Running end-to-end tests
 
